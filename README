@@ -1,0 +1,47 @@
+🏥 Cabinet Infirmier
+📖 Description
+
+Projet réalisé dans le cadre du cours de L3 MIAGE.
+L’objectif est de créer une application permettant à un cabinet infirmier d’organiser et de gérer les tournées de soins à domicile.
+
+Deux profils principaux :
+
+Secrétaire médicale : saisit les patients et affecte les tournées.
+
+Infirmier(ère) : consulte la liste de ses patients et le trajet optimal.
+
+🎯 Objectifs
+
+Modéliser les données du cabinet en UML et XML Schema (XSD)
+
+Créer un document XML conforme au schéma
+
+Effectuer des transformations XSLT (extraction ou affichage HTML)
+
+Utiliser XPath pour interroger les données
+
+Développer un mini serveur REST pour accéder aux informations
+
+🧩 Contenu du projet
+
+cabinet.xml — Données du cabinet et des patients
+
+cabinet.xsd — Schéma XML
+
+actes.xml — Liste des actes infirmiers (NGAP)
+
+*.xslt — Transformations de présentation
+
+README.md — Ce fichier
+
+⚙️ Technologies
+
+Langages : XML, XSD, XSLT, XPath
+
+Outils : VS Code, PlantUML, Google Maps API (optionnel)
+
+Versionnement : Git / GitHub
+
+👤 Auteur
+
+Aymane Berdai
