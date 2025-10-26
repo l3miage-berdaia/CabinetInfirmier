@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="data\js\" />
+      <Folder Include="data\photo\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="data\xslt\patient_xml.xsl">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Remove="data\chap\DOM_Xpath.cs" />
+      <Compile Include="data\chap\Dom_Xpath.cs" />
+    </ItemGroup>
+
+</Project>

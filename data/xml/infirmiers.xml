@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infirmiers xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <infirmier id="001">
+    <nom>Alice</nom>
+    <prénom>Dupont</prénom>
+    <photo>Dupont.png</photo>
+  </infirmier>
+  <infirmier id="002">
+    <nom>Bob</nom>
+    <prénom>Martin</prénom>
+    <photo>Martin.png</photo>
+  </infirmier>
+  <infirmier id="003">
+    <nom>Sadiki</nom>
+    <prénom>Mossab</prénom>
+    <photo>Mossab.png</photo>
+  </infirmier>
+</infirmiers>

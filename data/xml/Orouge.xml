@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cb:patient xsi:schemaLocation="http://www.univ-grenoble-alpes.fr/l3miage/medical ../xsd/patient.xsd" xmlns:cb="http://www.univ-grenoble-alpes.fr/l3miage/medical" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ac="http://www.univ-grenoble-alpes.fr/l3miage/actes">
+  <cb:nom>Orouge</cb:nom>
+  <cb:prénom>Elvire</cb:prénom>
+  <cb:naissance>1982-03-08</cb:naissance>
+  <cb:sexe>F</cb:sexe>
+  <cb:numéro>2 82 03 69 023 052 18</cb:numéro>
+  <cb:adresse>
+    <cb:étage>5</cb:étage>
+    <cb:numéro>23</cb:numéro>
+    <cb:rue>Rond-Point de la Croix de Vie</cb:rue>
+    <cb:codePostal>38700</cb:codePostal>
+    <cb:ville>La Tronche</cb:ville>
+  </cb:adresse>
+  <cb:visite date="2015-12-08">
+    <cb:intervenant>
+      <cb:nom>Fréchie</cb:nom>
+      <cb:prénom>Sarah</cb:prénom>
+    </cb:intervenant>
+    <cb:acte>
+            Pansement de brûlure étendue ou de plaie chimique ou thermique étendue,
+            sur une surface supérieure à 5% de la surface corporelle.
+        </cb:acte>
+  </cb:visite>
+</cb:patient>

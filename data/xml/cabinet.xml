@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Cabinet xmlns="http://www.univ-grenoble-alpes.fr/l3miage/medical" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.univ-grenoble-alpes.fr/l3miage/medical ../xsd/cabinet.xsd">
+  <nom>Soins à Grenoble</nom>
+  <!--Adresse Cabinet-->
+  <adresse>
+    <numéro>60</numéro>
+    <rue> rue de la Chimie</rue>
+    <codePostal>38041</codePostal>
+    <ville> Grenoble</ville>
+  </adresse>
+  <!-- Liste des infirmiers du cabinet -->
+  <infirmiers>
+    <!-- Infirmier 1 -->
+    <infirmier id="001">
+      <nom>Fréchie</nom>
+      <prénom>Sarah</prénom>
+      <photo>Sarah.png</photo>
+    </infirmier>
+    <!-- Infirmier 2 -->
+    <infirmier id="002">
+      <nom>Stické</nom>
+      <prénom>Sophie</prénom>
+      <photo>Sophie.png</photo>
+    </infirmier>
+    <!-- Infirmier 3 -->
+    <infirmier id="003">
+      <nom>Ochon</nom>
+      <prénom>Paul</prénom>
+      <photo>paul.png</photo>
+    </infirmier>
+    <infirmier id="004">
+      <nom>Némard</nom>
+      <prénom>Jean</prénom>
+      <photo>Jean.png</photo>
+    </infirmier>
+  </infirmiers>
+  <!-- Liste des patients suivis par le cabinet -->
+  <patients>
+    <!-- Patient 1 -->
+    <patient>
+      <nom>Alcôle</nom>
+      <prénom>Yvon</prénom>
+      <sexe>M</sexe>
+      <naissance>1998-08-22</naissance>
+      <numéro>1 98 08 22 055 458 52</numéro>
+      <!-- Adresse du patient 1 -->
+      <adresse>
+        <étage>6</étage>
+        <numéro>50</numéro>
+        <rue>avenue Félix Viallet</rue>
+        <codePostal>38000</codePostal>
+        <ville>Grenoble</ville>
+      </adresse>
+      <visite date="2020-08-03" intervenant="001">
+        <acte id="109" />
+      </visite>
+    </patient>
+    <!-- Premier patient ajouté -->
+    <patient>
+      <nom>Orouge</nom>
+      <prénom>Elvire</prénom>
+      <sexe>F</sexe>
+      <naissance>1982-03-08</naissance>
+      <numéro>2 82 03 69 023 052 18</numéro>
+      <adresse>
+        <étage>5</étage>
+        <numéro>23</numéro>
+        <rue>Rond-Point de la Croix de Vie</rue>
+        <codePostal>38700</codePostal>
+        <ville>La Tronche</ville>
+      </adresse>
+      <visite date="2015-12-08" intervenant="001">
+        <acte id="300" />
+      </visite>
+    </patient>
+    <!-- Deuxième patient ajouté -->
+    <patient>
+      <nom>Pien</nom>
+      <prénom>Oscare</prénom>
+      <sexe>M</sexe>
+      <naissance>1975-03-25</naissance>
+      <numéro>1 75 03 73 065 692 52</numéro>
+      <adresse>
+        <étage>3</étage>
+        <numéro>65</numéro>
+        <rue> rue Casimir Brenier</rue>
+        <codePostal>38000</codePostal>
+        <ville>Grenoble</ville>
+      </adresse>
+      <visite date="2015-12-08" intervenant="001">
+        <acte id="101" />
+      </visite>
+      <visite date="2017-12-08" intervenant="002">
+        <acte id="102" />
+      </visite>
+    </patient>
+    <!-- Troisième patient ajouté -->
+    <patient>
+      <nom>Kapoëtla</nom>
+      <prénom>Xavier</prénom>
+      <sexe>M</sexe>
+      <naissance>2011-08-02</naissance>
+      <numéro>1 11 08 33 063 035 21</numéro>
+      <adresse>
+        <numéro>25</numéro>
+        <rue>rue des Martyrs</rue>
+        <codePostal>38042</codePostal>
+        <ville>Grenoble</ville>
+      </adresse>
+      <visite date="2015-12-08" intervenant="001">
+        <acte id="111" />
+      </visite>
+    </patient>
+  </patients>
+</Cabinet>

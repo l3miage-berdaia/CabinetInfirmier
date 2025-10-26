@@ -1,0 +1,70 @@
+*{
+    margin :0;
+    padding :0; 
+    box-sizing : border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f4f4f9;
+    color:#333;
+    line-height: 1.6;
+}
+.cv-container{
+    max-width: 800px;
+    margin:20px auto;
+    padding :20px;
+    border-radius:10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+header{
+    text-align:center;
+    margin-bottom:20px;
+}
+.profile-photo{
+    width:120px;
+    height:120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+h1{
+    color :#004f87;
+    margin-top:15px;
+    margin-bottom:10px;
+    border-bottom: 2px solid #004f87;
+    padding-bottom:5px;
+    
+}
+ul{
+    list-style-type:none;
+    padding:0;
+}
+.Contact-info ul ,.skills ul ,.projects ul,.hobbies-languages ul{
+    margin-left:20px;
+}
+table {
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+table, td, th {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+th{
+    background-color: #f2f2f2;
+}
+a{
+    text-decoration: none;
+    color:blue;
+}
+button {
+    padding :10px 20px;
+    font-size:16px;
+    background-color: blue;
+    color:#fff;
+    border:none;
+    border-radius: 4px;
+    cursor: pointer;
+    
+}

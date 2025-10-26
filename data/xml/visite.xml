@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Visite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" date="2024-05-03" intervenant="001">
+  <acte id="300" />
+</Visite>

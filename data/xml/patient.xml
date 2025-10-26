@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<patient xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <nom>Jean</nom>
+  <prénom>Valjean</prénom>
+  <sexe>M</sexe>
+  <naissance>2011-08-02</naissance>
+  <numéro>1 11 08 33 063 035 21</numéro>
+  <adresse>
+    <étage>2</étage>
+    <numéro>15</numéro>
+    <rue>Rue de vercors</rue>
+    <codePostal>38000</codePostal>
+    <ville>Grenoble</ville>
+  </adresse>
+  <visite date="2024-05-03" intervenant="001">
+    <acte id="300" />
+  </visite>
+  <visite date="2023-04-16" intervenant="002">
+    <acte id="111" />
+  </visite>
+</patient>

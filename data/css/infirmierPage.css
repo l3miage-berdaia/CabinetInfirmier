@@ -1,0 +1,46 @@
+body {
+    font-family: Arial ,sans serif;
+    background-color: #F4F4F4;
+    margin :0;
+    padding :20px;
+}
+h1{
+    text-align: center;
+    color: #333;
+}
+.patient-info{
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+h2{
+    color: #333333;
+}
+p{
+    line-height: 1.6;
+    color : #555;
+}
+button{
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background-color: #2980b9;
+}
+.error{
+    color: red;
+    font-weight: bold;
+}
+
+.adresse{
+    color: #777;
+    font-style: italic;
+}
